@@ -1,4 +1,5 @@
-const key = '379ff52848c1769b922c6f349a2d63b0';
+
+const key = API_KEY;
 
 document.querySelector('input').addEventListener('keypress', function(event) {
     if (event.key === 'Enter') {
